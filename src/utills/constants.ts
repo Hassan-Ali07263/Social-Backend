@@ -1,0 +1,62 @@
+export const constMessages={
+    success:"Success",
+    failed:"Failed",
+
+    tooManyRequests:"Too many requests from this Api, Please try again after 15 minutes.",
+    tooManyRequests2:"Too many requests from this Api, Please try again later",
+    tooManyLogins:"Too many login attempts, Please try again after an hour",
+
+    internalServerError:"Internal server error",
+    somethingWentWrong:"Something went wrong",
+
+    authTest:"Auth api tested successfully",
+
+    missingField:"All fields are required",
+    userExists:"User already exists",
+    userNotExists:"No user found with such email",
+    NoUserWithId:"No user found with such id",
+    userRegistered:"User registered successfully",
+    emailNotSent:"Failed to send email",
+    missingOtp:"Email and otp is required",
+    wrongOtp:"Wrong OTP",
+    otpExpire:"Otp Expired",
+    otpVerify:"Otp verified",
+    otpSend:"Otp sent to email",
+    jwtError:"Error while generating token",
+    logedIn:"User loged in successfully",
+    wrongPassword:"Wrong password",
+    tokenMissing:"Token is missing",
+    invalidToken:"Invalid token",
+    passwordReset:"Password reset successfully",
+    fetchedSuccessfully:"Data fetched successfully",
+    profileUpdated:"Profile updated successfully",
+    notificationSent:"Notification sent successfully",
+    notificationSaved:"Notification saved successfully",
+    tokenSaved:"Fcm token saved successfully",
+    postCreated:"Post created successfully",
+    misingParams:"Missing required parameters",
+    postsFetched:"Posts fetched successfully",
+    postNotFound:"No post found with such id",
+    postDisliked:"Post disliked successfully",
+    postLiked:"Post liked successfully",
+    commentAdded:"Comment added successfully",
+    dislikeNotification:"Dislike Notification",
+    likeNotification:"Like Notification",
+    commentNotification:"Comment Notification",
+    loginNotification:"Login Alert",
+    dislikeMessage:"Someone disliked your post",
+    likeMessage:"Someone liked your post",
+    commentMessage:(name:string,comment:string)=>`${name} commented on your post: ${comment}`,
+    messageSent:"Message sent successfully",
+    noMessages:"No messages found between these users",
+    chatFetched:"Chat fetched successfully",
+    chatCleared:"Chat cleared successfully",
+    userDeleted:"User deleted successfully"
+}
+
+export const categories={
+    like:"like",
+    comment:"comment",
+    login:"login",
+    disLike:"dislike"
+}
